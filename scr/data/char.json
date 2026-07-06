@@ -1,0 +1,14 @@
+{
+    "hero": {
+        "name": "主人公",
+        "color": "#ffffff"
+    },
+    "stranger": {
+        "name": "謎の男",
+        "color": "#ff3333"
+    },
+    "system": {
+        "name": "システム",
+        "color": "#888888"
+    }
+}
